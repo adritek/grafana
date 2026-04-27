@@ -1,7 +1,7 @@
 import { css } from '@emotion/css';
 import { memo } from 'react';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { Icon, TextLink, Tooltip, useStyles2, type PopoverContent } from '@grafana/ui';
 
 import { type FuncInstance } from '../gfunc';

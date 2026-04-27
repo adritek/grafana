@@ -2,7 +2,8 @@ import { css } from '@emotion/css';
 import { useEffect, useState, useMemo } from 'react';
 import { major, compare, lte } from 'semver';
 
-import { dateTimeFormatTimeAgo, type GrafanaTheme2 } from '@grafana/data';
+import { dateTimeFormatTimeAgo } from '@grafana/data/datetime';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { Trans, t } from '@grafana/i18n';
 import { config } from '@grafana/runtime';
 import { useStyles2, Badge } from '@grafana/ui';

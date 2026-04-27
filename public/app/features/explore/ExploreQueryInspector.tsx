@@ -2,7 +2,8 @@ import { css } from '@emotion/css';
 import { useEffect, useState } from 'react';
 import { connect, type ConnectedProps } from 'react-redux';
 
-import { CoreApp, type GrafanaTheme2, LoadingState } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import { CoreApp, LoadingState } from '@grafana/data/types';
 import { t } from '@grafana/i18n';
 import { reportInteraction } from '@grafana/runtime';
 import { defaultTimeZone, type TimeZone } from '@grafana/schema';

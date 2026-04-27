@@ -1,7 +1,8 @@
 import { css, cx } from '@emotion/css';
 import { useLocation } from 'react-use';
 
-import { type GrafanaTheme2, intervalToAbbreviatedDurationString } from '@grafana/data';
+import { intervalToAbbreviatedDurationString } from '@grafana/data/datetime';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { Trans, t } from '@grafana/i18n';
 import { Icon, Stack, useStyles2 } from '@grafana/ui';
 import alertDef from 'app/features/alerting/state/alertDef';

@@ -1,8 +1,8 @@
 import { css } from '@emotion/css';
 import { useState } from 'react';
 
-import { type GrafanaTheme2 } from '@grafana/data';
 import { GrafanaEdition } from '@grafana/data/internal';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { t, Trans } from '@grafana/i18n';
 import { config } from '@grafana/runtime';
 import { Text, Stack, useStyles2, Button, LinkButton } from '@grafana/ui';

@@ -1,4 +1,4 @@
-import { DashboardCursorSync } from '@grafana/data';
+import { DashboardCursorSync } from '@grafana/data/types';
 import {
   AdHocFiltersVariable,
   GroupByVariable,

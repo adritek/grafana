@@ -1,7 +1,7 @@
 import { css } from '@emotion/css';
 import { type ReactNode } from 'react';
 
-import { colorManipulator, type GrafanaTheme2 } from '@grafana/data';
+import { colorManipulator, type GrafanaTheme2 } from '@grafana/data/themes';
 import { Badge, Icon, useStyles2, useTheme2 } from '@grafana/ui';
 
 import { type AccentColorKey, type SplashFeature } from './splashContent';

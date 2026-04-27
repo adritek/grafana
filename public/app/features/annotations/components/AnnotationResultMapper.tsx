@@ -1,17 +1,16 @@
 import { css } from '@emotion/css';
 import { memo, useState, useEffect, useCallback } from 'react';
 
+import { getFieldDisplayName } from '@grafana/data/field';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import {
   type SelectableValue,
-  getFieldDisplayName,
   type AnnotationEvent,
   type AnnotationEventMappings,
   type AnnotationEventFieldMapping,
-  formattedValueToString,
   AnnotationEventFieldSource,
-  getValueFormat,
-  type GrafanaTheme2,
-} from '@grafana/data';
+} from '@grafana/data/types';
+import { formattedValueToString, getValueFormat } from '@grafana/data/valueFormats';
 import { Trans, t } from '@grafana/i18n';
 import { Select, Tooltip, Icon, useStyles2, Label } from '@grafana/ui';
 

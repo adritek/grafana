@@ -2,7 +2,8 @@ import { css } from '@emotion/css';
 import { useEffect, useState, type JSX } from 'react';
 import { connect, type ConnectedProps } from 'react-redux';
 
-import { type GrafanaTheme2, type OrgRole } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { OrgRole } from '@grafana/data/types';
 import { Trans, t } from '@grafana/i18n';
 import {
   ConfirmModal,

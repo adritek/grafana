@@ -1,7 +1,9 @@
 import uPlot, { type Axis, type AlignedData, type Scale } from 'uplot';
 
-import { colorManipulator, dateTimeFormat, type GrafanaTheme2, systemDateFormats, type TimeZone } from '@grafana/data';
 import { type DataFrame } from '@grafana/data/dataframe';
+import { dateTimeFormat, systemDateFormats } from '@grafana/data/datetime';
+import { colorManipulator, type GrafanaTheme2 } from '@grafana/data/themes';
+import type { TimeZone } from '@grafana/data/types';
 import {
   StackingMode,
   VisibilityMode,

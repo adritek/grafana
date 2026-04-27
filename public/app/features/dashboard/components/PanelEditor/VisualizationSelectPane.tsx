@@ -2,7 +2,8 @@ import { css } from '@emotion/css';
 import { useCallback, useRef, useState } from 'react';
 import { useLocalStorage } from 'react-use';
 
-import { type GrafanaTheme2, type PanelData, type SelectableValue } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { PanelData, SelectableValue } from '@grafana/data/types';
 import { selectors } from '@grafana/e2e-selectors';
 import { t } from '@grafana/i18n';
 import { Button, Field, FilterInput, RadioButtonGroup, ScrollContainer, useStyles2 } from '@grafana/ui';

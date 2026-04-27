@@ -1,7 +1,7 @@
 import { css } from '@emotion/css';
 import { type ReactElement } from 'react';
 
-import { textUtil } from '@grafana/data';
+import { textUtil } from '@grafana/data/text';
 import { t } from '@grafana/i18n';
 import { Badge, useStyles2 } from '@grafana/ui';
 

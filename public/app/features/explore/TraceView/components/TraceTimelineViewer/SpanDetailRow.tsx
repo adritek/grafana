@@ -15,7 +15,8 @@
 import { css } from '@emotion/css';
 import React from 'react';
 
-import { type CoreApp, type GrafanaTheme2, type LinkModel, type TimeRange, type TraceLog } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { CoreApp, LinkModel, TimeRange, TraceLog } from '@grafana/data/types';
 import { type TraceToProfilesOptions } from '@grafana/o11y-ds-frontend';
 import { type TimeZone } from '@grafana/schema';
 import { stylesFactory, withTheme2 } from '@grafana/ui';

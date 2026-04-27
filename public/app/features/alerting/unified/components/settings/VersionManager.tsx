@@ -3,7 +3,7 @@ import { omit } from 'lodash';
 import moment from 'moment';
 import { useState } from 'react';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { Trans, t } from '@grafana/i18n';
 import {
   Alert,

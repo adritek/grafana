@@ -1,7 +1,9 @@
 import * as React from 'react';
 
-import { DataTransformerID, getFrameDisplayName, type SelectableValue } from '@grafana/data';
 import { type DataFrame } from '@grafana/data/dataframe';
+import { getFrameDisplayName } from '@grafana/data/field';
+import { DataTransformerID } from '@grafana/data/transformations';
+import type { SelectableValue } from '@grafana/data/types';
 import { t } from '@grafana/i18n';
 import { Field, Select, Stack, Switch, useStyles2 } from '@grafana/ui';
 import { QueryOperationRow } from 'app/core/components/QueryOperationRow/QueryOperationRow';

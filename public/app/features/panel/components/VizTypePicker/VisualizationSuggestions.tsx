@@ -2,13 +2,8 @@ import { css } from '@emotion/css';
 import { useState, useEffect, useCallback, useMemo, useRef } from 'react';
 import { useAsyncRetry } from 'react-use';
 
-import {
-  type GrafanaTheme2,
-  type PanelData,
-  type PanelModel,
-  type PanelPluginMeta,
-  type PanelPluginVisualizationSuggestion,
-} from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { PanelData, PanelModel, PanelPluginMeta, PanelPluginVisualizationSuggestion } from '@grafana/data/types';
 import { Trans, t } from '@grafana/i18n';
 import { config } from '@grafana/runtime';
 import { useListedPanelPluginMetas } from '@grafana/runtime/internal';

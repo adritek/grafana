@@ -2,7 +2,7 @@ import { css } from '@emotion/css';
 import { take, takeRight, uniqueId } from 'lodash';
 import { type FC } from 'react';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { Stack, getTagColorsFromName, useStyles2 } from '@grafana/ui';
 import { type ObjectMatcher } from 'app/plugins/datasource/alertmanager/types';
 

@@ -1,6 +1,6 @@
 import { css, cx } from '@emotion/css';
 
-import { type GrafanaTheme2, ThemeContext } from '@grafana/data';
+import { type GrafanaTheme2, ThemeContext } from '@grafana/data/themes';
 import { Trans } from '@grafana/i18n';
 import { Box, Divider, Icon, Stack, useStyles2 } from '@grafana/ui';
 

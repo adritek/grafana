@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 
-import { DashboardCursorSync, type PanelProps, useDataLinksContext } from '@grafana/data';
+import { useDataLinksContext } from '@grafana/data/field';
+import { DashboardCursorSync, type PanelProps } from '@grafana/data/types';
 import { PanelDataErrorView } from '@grafana/runtime';
 import {
   AxisPlacement,

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 
-import { type ThemeBreakpointsKey } from '@grafana/data';
+import type { ThemeBreakpointsKey } from '@grafana/data/themes';
 import { useTheme2 } from '@grafana/ui';
 
 export function useMediaQueryMinWidth(breakpoint: ThemeBreakpointsKey): boolean {

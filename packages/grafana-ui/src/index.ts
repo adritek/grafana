@@ -440,7 +440,7 @@ export { logOptions } from './utils/logOptions';
 
 export { DOMUtil, ReactUtils, floatingUtils };
 
-export { ThemeContext } from '@grafana/data';
+export { ThemeContext } from '@grafana/data/themes';
 export {
   withTheme,
   withTheme2,

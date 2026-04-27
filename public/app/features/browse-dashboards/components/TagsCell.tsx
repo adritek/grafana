@@ -1,7 +1,7 @@
 import { css } from '@emotion/css';
 import { type CellProps } from 'react-table';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { TagList, useStyles2 } from '@grafana/ui';
 
 import { type DashboardsTreeItem } from '../types';

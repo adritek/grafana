@@ -4,18 +4,18 @@ import * as React from 'react';
 import { type ChangeEvent, useState } from 'react';
 import { useFormContext } from 'react-hook-form';
 
+import { rangeUtil } from '@grafana/data/datetime';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import {
   CoreApp,
   type DataSourceApi,
   type DataSourceInstanceSettings,
-  type GrafanaTheme2,
   LoadingState,
   type PanelData,
   type RelativeTimeRange,
   type ThresholdsConfig,
   getDefaultRelativeTimeRange,
-  rangeUtil,
-} from '@grafana/data';
+} from '@grafana/data/types';
 import { Trans, t } from '@grafana/i18n';
 import { config } from '@grafana/runtime';
 import { type DataQuery } from '@grafana/schema';

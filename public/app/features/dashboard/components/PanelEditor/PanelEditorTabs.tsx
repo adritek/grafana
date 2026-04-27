@@ -2,7 +2,7 @@ import { css } from '@emotion/css';
 import { memo, useCallback, useEffect } from 'react';
 import { Subscription } from 'rxjs';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { config, reportInteraction } from '@grafana/runtime';
 import { Tab, TabContent, TabsBar, toIconName, useForceUpdate, useStyles2 } from '@grafana/ui';
 import { PanelAlertTab } from 'app/features/alerting/unified/PanelAlertTab';

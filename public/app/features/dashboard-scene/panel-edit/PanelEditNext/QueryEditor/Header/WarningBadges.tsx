@@ -2,7 +2,8 @@ import { css } from '@emotion/css';
 import { capitalize, filter, uniqBy } from 'lodash';
 import { useMemo } from 'react';
 
-import { type GrafanaTheme2, type QueryResultMetaNotice } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { QueryResultMetaNotice } from '@grafana/data/types';
 import { Badge, useStyles2 } from '@grafana/ui';
 import { filterPanelDataToQuery } from 'app/features/query/components/QueryEditorRow';
 

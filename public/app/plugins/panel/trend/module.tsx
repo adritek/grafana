@@ -1,5 +1,6 @@
-import { PanelPlugin, VisualizationSuggestionScore } from '@grafana/data';
 import { type Field, FieldType } from '@grafana/data/dataframe';
+import { PanelPlugin } from '@grafana/data/panel';
+import { VisualizationSuggestionScore } from '@grafana/data/types';
 import { t } from '@grafana/i18n';
 import { GraphDrawStyle } from '@grafana/schema';
 import { commonOptionsBuilder } from '@grafana/ui';

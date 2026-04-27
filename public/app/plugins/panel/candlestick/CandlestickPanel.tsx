@@ -4,8 +4,9 @@
 import { useMemo, useState } from 'react';
 import type uPlot from 'uplot';
 
-import { getDisplayProcessor, type PanelProps, useDataLinksContext } from '@grafana/data';
 import { type Field } from '@grafana/data/dataframe';
+import { getDisplayProcessor, useDataLinksContext } from '@grafana/data/field';
+import type { PanelProps } from '@grafana/data/types';
 import { config, PanelDataErrorView } from '@grafana/runtime';
 import { DashboardCursorSync, TooltipDisplayMode } from '@grafana/schema';
 import {

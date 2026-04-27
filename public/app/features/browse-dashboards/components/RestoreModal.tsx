@@ -2,7 +2,7 @@ import { css } from '@emotion/css';
 import { skipToken } from '@reduxjs/toolkit/query';
 import { useState } from 'react';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { Trans, t } from '@grafana/i18n';
 import { config, reportInteraction } from '@grafana/runtime';
 import { ConfirmModal, Space, Text, useStyles2 } from '@grafana/ui';

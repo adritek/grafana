@@ -1,4 +1,5 @@
-import { FieldColorModeId, FieldConfigProperty, PanelPlugin } from '@grafana/data';
+import { PanelPlugin } from '@grafana/data/panel';
+import { FieldColorModeId, FieldConfigProperty } from '@grafana/data/types';
 import { t } from '@grafana/i18n';
 import { SortOrder } from '@grafana/schema';
 import { commonOptionsBuilder } from '@grafana/ui';

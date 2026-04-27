@@ -1,6 +1,7 @@
 import { css } from '@emotion/css';
 
-import { type DataSourceInstanceSettings, type DataSourceJsonData, type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { DataSourceInstanceSettings, DataSourceJsonData } from '@grafana/data/types';
 import { useStyles2, useTheme2 } from '@grafana/ui';
 
 export interface DataSourceLogoProps {

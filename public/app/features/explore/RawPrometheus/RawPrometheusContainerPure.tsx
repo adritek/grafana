@@ -1,8 +1,9 @@
 import { css } from '@emotion/css';
 import { memo, useState } from 'react';
 
-import { type GrafanaTheme2, type LoadingState, type SelectableValue } from '@grafana/data';
 import { type DataFrame } from '@grafana/data/dataframe';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { LoadingState, SelectableValue } from '@grafana/data/types';
 import { config, reportInteraction } from '@grafana/runtime';
 import { RadioButtonGroup, Table, type AdHocFilterItem, PanelChrome, useStyles2 } from '@grafana/ui';
 import { PANEL_BORDER } from 'app/core/constants';

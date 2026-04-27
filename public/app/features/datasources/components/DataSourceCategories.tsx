@@ -1,7 +1,8 @@
 import { css } from '@emotion/css';
 import { useCallback } from 'react';
 
-import { type DataSourcePluginMeta, type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { DataSourcePluginMeta } from '@grafana/data/types';
 import { Trans } from '@grafana/i18n';
 import { reportInteraction } from '@grafana/runtime';
 import { LinkButton, useStyles2 } from '@grafana/ui';

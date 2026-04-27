@@ -1,7 +1,7 @@
 import { css } from '@emotion/css';
 import { useMemo } from 'react';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { t } from '@grafana/i18n';
 import { type SceneComponentProps, VizPanel } from '@grafana/scenes';
 import { Icon, useStyles2 } from '@grafana/ui';

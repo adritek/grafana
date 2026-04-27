@@ -2,7 +2,8 @@ import { css, cx } from '@emotion/css';
 import { memo, useCallback, useState, type JSX } from 'react';
 import { useDebounce } from 'react-use';
 
-import { type GrafanaTheme2, type PanelPluginMeta, type SelectableValue } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { PanelPluginMeta, SelectableValue } from '@grafana/data/types';
 import { t } from '@grafana/i18n';
 import { useStyles2, Stack, FilterInput } from '@grafana/ui';
 

@@ -2,7 +2,8 @@ import { css } from '@emotion/css';
 import { isEqual } from 'lodash';
 import { useCallback, useMemo, useRef, useState } from 'react';
 
-import { type GrafanaTheme2, type SelectableValue } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { SelectableValue } from '@grafana/data/types';
 import { Trans, t } from '@grafana/i18n';
 import { type AdHocFilterWithLabels, AdHocFiltersComboboxRenderer, type AdHocFiltersController } from '@grafana/scenes';
 import { Icon, Stack, Tooltip, useStyles2 } from '@grafana/ui';

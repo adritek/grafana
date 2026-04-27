@@ -1,7 +1,7 @@
 import { css, cx } from '@emotion/css';
 import Prism, { type Grammar } from 'prismjs';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { t } from '@grafana/i18n';
 import { useTheme2 } from '@grafana/ui';
 

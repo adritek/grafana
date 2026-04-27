@@ -2,7 +2,9 @@ import { css } from '@emotion/css';
 import { useCallback, useState } from 'react';
 import { useFormContext } from 'react-hook-form';
 
-import { type GrafanaTheme2, ReducerID, type SelectableValue } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import { ReducerID } from '@grafana/data/transformations';
+import type { SelectableValue } from '@grafana/data/types';
 import { Trans, t } from '@grafana/i18n';
 import {
   Combobox,

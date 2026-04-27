@@ -2,14 +2,14 @@ import { DragDropContext, type DropResult, Droppable } from '@hello-pangea/dnd';
 import { omit } from 'lodash';
 import { PureComponent, useState } from 'react';
 
+import { rangeUtil } from '@grafana/data/datetime';
 import {
   type DataSourceInstanceSettings,
   LoadingState,
   type PanelData,
   type RelativeTimeRange,
-  getDataSourceRef,
-  rangeUtil,
-} from '@grafana/data';
+} from '@grafana/data/types';
+import { getDataSourceRef } from '@grafana/data/utils';
 import { Trans } from '@grafana/i18n';
 import { getDataSourceSrv } from '@grafana/runtime';
 import { type DataQuery } from '@grafana/schema';

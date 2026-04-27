@@ -2,7 +2,7 @@ import { css } from '@emotion/css';
 import { useEffect } from 'react';
 import { useNavigate } from 'react-router-dom-v5-compat';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { Trans } from '@grafana/i18n';
 import { type IconName, Text, useStyles2 } from '@grafana/ui';
 import { useURLSearchParams } from 'app/features/alerting/unified/hooks/useURLSearchParams';

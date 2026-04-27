@@ -2,7 +2,7 @@ import { css } from '@emotion/css';
 import { useRef } from 'react';
 import * as React from 'react';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { useStyles2 } from '@grafana/ui';
 import { type ConnectionCoordinates } from 'app/features/canvas/element';
 

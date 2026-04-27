@@ -3,7 +3,8 @@ import { isEqual } from 'lodash';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useSet } from 'react-use';
 
-import { type GrafanaTheme2, type UrlQueryMap } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { UrlQueryMap } from '@grafana/data/utils';
 import { Trans, t } from '@grafana/i18n';
 import { config } from '@grafana/runtime';
 import { Alert, Button, LoadingPlaceholder, Stack, Tab, TabContent, TabsBar, useStyles2 } from '@grafana/ui';

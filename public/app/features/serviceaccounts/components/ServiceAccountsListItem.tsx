@@ -2,7 +2,8 @@ import { css, cx } from '@emotion/css';
 import { memo } from 'react';
 import Skeleton from 'react-loading-skeleton';
 
-import { type GrafanaTheme2, type OrgRole } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { OrgRole } from '@grafana/data/types';
 import { Trans, t } from '@grafana/i18n';
 import { Button, Icon, IconButton, Stack, useStyles2 } from '@grafana/ui';
 import { type SkeletonComponent, attachSkeleton } from '@grafana/ui/unstable';

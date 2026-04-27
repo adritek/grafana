@@ -1,8 +1,9 @@
 import { css } from '@emotion/css';
 import { useMemo } from 'react';
 
-import { DataLinksContext, type SplitOpen, type TimeRange } from '@grafana/data';
 import { type DataFrame } from '@grafana/data/dataframe';
+import { DataLinksContext } from '@grafana/data/field';
+import type { SplitOpen, TimeRange } from '@grafana/data/types';
 import { t } from '@grafana/i18n';
 import { PanelChrome, useStyles2 } from '@grafana/ui';
 import { type StoreState, useSelector } from 'app/types/store';

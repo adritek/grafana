@@ -2,7 +2,9 @@ import { css } from '@emotion/css';
 import { type JSX, useState } from 'react';
 import { useForm } from 'react-hook-form';
 
-import { type GrafanaTheme2, locationUtil, type NavModelItem } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { NavModelItem } from '@grafana/data/types';
+import { locationUtil } from '@grafana/data/utils';
 import { Trans, t } from '@grafana/i18n';
 import { config, reportInteraction } from '@grafana/runtime';
 import { Button, Checkbox, Field, FieldSet, Input, Stack, useStyles2 } from '@grafana/ui';

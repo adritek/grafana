@@ -1,7 +1,9 @@
 import { css } from '@emotion/css';
 
-import { formattedValueToString, getDisplayProcessor, type GrafanaTheme2 } from '@grafana/data';
 import { type Field } from '@grafana/data/dataframe';
+import { getDisplayProcessor } from '@grafana/data/field';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import { formattedValueToString } from '@grafana/data/valueFormats';
 import { type CustomCellRendererProps, useStyles2, useTheme2 } from '@grafana/ui';
 import { MaybeWrapWithLink } from '@grafana/ui/internal';
 import { type LogsFrame } from 'app/features/logs/logsFrame';

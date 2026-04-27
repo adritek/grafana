@@ -1,7 +1,9 @@
 import { css } from '@emotion/css';
 import { useState } from 'react';
 
-import { type ExploreUrlState, type GrafanaTheme2, serializeStateToUrlParam, toURLRange } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { ExploreUrlState } from '@grafana/data/types';
+import { serializeStateToUrlParam, toURLRange } from '@grafana/data/utils';
 import { Trans, t } from '@grafana/i18n';
 import {
   type SceneComponentProps,

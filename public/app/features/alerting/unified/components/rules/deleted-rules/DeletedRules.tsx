@@ -1,6 +1,6 @@
 import { useState } from 'react';
 
-import { dateTimeFormat, dateTimeFormatTimeAgo } from '@grafana/data';
+import { dateTimeFormat, dateTimeFormatTimeAgo } from '@grafana/data/datetime';
 import { Trans, t } from '@grafana/i18n';
 import { Button, type Column, EmptyState, InteractiveTable, Stack } from '@grafana/ui';
 import { type GrafanaRuleDefinition, type RulerGrafanaRuleDTO } from 'app/types/unified-alerting-dto';

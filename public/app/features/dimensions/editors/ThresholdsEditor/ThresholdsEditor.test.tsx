@@ -1,7 +1,8 @@
 import { render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 
-import { createTheme, type Threshold, ThresholdsMode } from '@grafana/data';
+import { createTheme } from '@grafana/data/themes';
+import { type Threshold, ThresholdsMode } from '@grafana/data/types';
 import { mockThemeContext } from '@grafana/ui';
 
 import { ThresholdsEditor, type Props } from './ThresholdsEditor';

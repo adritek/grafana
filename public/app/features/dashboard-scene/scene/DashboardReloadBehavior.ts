@@ -1,6 +1,6 @@
 import { debounce, isEqual } from 'lodash';
 
-import { type UrlQueryMap } from '@grafana/data';
+import type { UrlQueryMap } from '@grafana/data/utils';
 import {
   sceneGraph,
   SceneObjectBase,

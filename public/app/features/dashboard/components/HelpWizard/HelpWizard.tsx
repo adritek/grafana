@@ -2,7 +2,8 @@ import { css } from '@emotion/css';
 import { useMemo, useEffect } from 'react';
 import AutoSizer from 'react-virtualized-auto-sizer';
 
-import { type PanelPlugin, type GrafanaTheme2 } from '@grafana/data';
+import type { PanelPlugin } from '@grafana/data/panel';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { Trans, t } from '@grafana/i18n';
 import { config } from '@grafana/runtime';
 import {

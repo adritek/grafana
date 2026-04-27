@@ -1,7 +1,8 @@
 import { css } from '@emotion/css';
 import memoizeOne from 'memoize-one';
 
-import { type CoreApp, type GrafanaTheme2, type LogRowModel } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { CoreApp, LogRowModel } from '@grafana/data/types';
 import { t } from '@grafana/i18n';
 import { reportInteraction } from '@grafana/runtime';
 import { IconButton, type Themeable2 } from '@grafana/ui';

@@ -1,6 +1,6 @@
 import { forwardRef, type PropsWithChildren } from 'react';
 
-import { type IconName } from '@grafana/data';
+import type { IconName } from '@grafana/data/types';
 import { Icon, Tooltip, Box, Stack } from '@grafana/ui';
 import { type Unit } from 'app/types/user';
 

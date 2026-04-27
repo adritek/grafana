@@ -1,6 +1,6 @@
 import { type ValidationRule } from 'react-hook-form';
 
-import { type SelectableValue } from '@grafana/data';
+import type { SelectableValue } from '@grafana/data/types';
 import { type IconName } from '@grafana/ui';
 
 export interface AlertRuleDTO {

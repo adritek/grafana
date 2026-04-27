@@ -1,7 +1,7 @@
 import { css } from '@emotion/css';
 import { type FocusEvent, type ReactNode } from 'react';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { Icon, Input, Tooltip, useStyles2 } from '@grafana/ui';
 
 import { CONTENT_SIDE_BAR, QUERY_OPTION_FIELD_CONFIG } from '../../constants';

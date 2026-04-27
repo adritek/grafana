@@ -1,7 +1,7 @@
 import { css } from '@emotion/css';
 import { useId, useMemo, type JSX } from 'react';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { InlineLabel, SegmentSection, useStyles2 } from '@grafana/ui';
 
 import type InfluxDatasource from '../../../../../datasource';

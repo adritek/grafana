@@ -1,8 +1,12 @@
 import * as React from 'react';
 import uPlot, { type AlignedData } from 'uplot';
 
-import { formattedValueToString, getFieldColorModeForField, getFieldSeriesColor, type GrafanaTheme2, roundDecimals, histogramBucketSizes, histogramFrameBucketMaxFieldName } from '@grafana/data';
 import { type DataFrame, FieldType } from '@grafana/data/dataframe';
+import { getFieldColorModeForField, getFieldSeriesColor } from '@grafana/data/field';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import { histogramBucketSizes, histogramFrameBucketMaxFieldName } from '@grafana/data/transformations';
+import { roundDecimals } from '@grafana/data/utils';
+import { formattedValueToString } from '@grafana/data/valueFormats';
 import {
   type VizLegendOptions,
   ScaleDistribution,

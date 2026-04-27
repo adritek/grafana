@@ -1,7 +1,9 @@
 import { css } from '@emotion/css';
 import { useCallback, useMemo, type MouseEvent, useRef, type ChangeEvent } from 'react';
 
-import { colorManipulator, type GrafanaTheme2, type LogRowModel, store } from '@grafana/data';
+import { colorManipulator, type GrafanaTheme2 } from '@grafana/data/themes';
+import type { LogRowModel } from '@grafana/data/types';
+import { store } from '@grafana/data/utils';
 import { t } from '@grafana/i18n';
 import { reportInteraction } from '@grafana/runtime';
 import { IconButton, Input, useStyles2 } from '@grafana/ui';

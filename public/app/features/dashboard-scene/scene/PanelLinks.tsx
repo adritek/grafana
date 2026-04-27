@@ -1,4 +1,4 @@
-import { type DataLink, type LinkModel } from '@grafana/data';
+import type { DataLink, LinkModel } from '@grafana/data/types';
 import { t } from '@grafana/i18n';
 import {
   type SceneComponentProps,

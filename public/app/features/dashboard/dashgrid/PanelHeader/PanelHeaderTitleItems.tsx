@@ -1,13 +1,7 @@
 import { css, cx } from '@emotion/css';
 
-import {
-  AlertState,
-  type DataLink,
-  type GrafanaTheme2,
-  type LinkModel,
-  type PanelData,
-  type PanelModel,
-} from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import { AlertState, type DataLink, type LinkModel, type PanelData, type PanelModel } from '@grafana/data/types';
 import { Icon, PanelChrome, TimePickerTooltip, Tooltip, useStyles2 } from '@grafana/ui';
 
 import { PanelLinks } from '../PanelLinks';

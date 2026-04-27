@@ -1,7 +1,7 @@
 import { css } from '@emotion/css';
 import { uniq } from 'lodash';
 
-import { type SelectableValue } from '@grafana/data';
+import type { SelectableValue } from '@grafana/data/types';
 import { Trans, t } from '@grafana/i18n';
 import { Icon, Label, MultiSelect, Tooltip, useStyles2 } from '@grafana/ui';
 import { type AlertmanagerGroup } from 'app/plugins/datasource/alertmanager/types';

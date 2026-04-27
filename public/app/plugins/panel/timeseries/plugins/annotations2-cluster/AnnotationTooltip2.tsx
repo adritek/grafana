@@ -1,6 +1,7 @@
 import { css } from '@emotion/css';
 
-import { type ActionModel, type GrafanaTheme2, type LinkModel } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { ActionModel, LinkModel } from '@grafana/data/types';
 import { usePanelContext, useStyles2 } from '@grafana/ui';
 import { VizTooltipFooter } from '@grafana/ui/internal';
 

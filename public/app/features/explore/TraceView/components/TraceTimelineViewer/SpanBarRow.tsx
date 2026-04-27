@@ -16,7 +16,8 @@ import { css, keyframes } from '@emotion/css';
 import cx from 'classnames';
 import * as React from 'react';
 
-import { type GrafanaTheme2, type TraceKeyValuePair } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { TraceKeyValuePair } from '@grafana/data/types';
 import { t } from '@grafana/i18n';
 import { DURATION, NONE, TAG } from '@grafana/o11y-ds-frontend';
 import { Icon, stylesFactory, Tooltip, withTheme2 } from '@grafana/ui';

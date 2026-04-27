@@ -2,7 +2,7 @@
 import { css, cx } from '@emotion/css';
 import { PureComponent } from 'react';
 
-import { type PanelProps } from '@grafana/data';
+import type { PanelProps } from '@grafana/data/types';
 import { Trans, t } from '@grafana/i18n';
 import { config, reportInteraction } from '@grafana/runtime';
 import { Button, Spinner, stylesFactory } from '@grafana/ui';

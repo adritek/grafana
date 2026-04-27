@@ -1,6 +1,7 @@
 import { css } from '@emotion/css';
 
-import { type GrafanaTheme2, type IconName } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { IconName } from '@grafana/data/types';
 import { Button, useStyles2 } from '@grafana/ui';
 
 export const getStyles = (theme: GrafanaTheme2) => ({

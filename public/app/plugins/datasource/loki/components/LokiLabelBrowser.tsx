@@ -4,7 +4,8 @@ import { type ChangeEvent } from 'react';
 import * as React from 'react';
 import { FixedSizeList } from 'react-window';
 
-import { type CoreApp, type GrafanaTheme2, type TimeRange } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { CoreApp, TimeRange } from '@grafana/data/types';
 import { reportInteraction } from '@grafana/runtime';
 import {
   Button,

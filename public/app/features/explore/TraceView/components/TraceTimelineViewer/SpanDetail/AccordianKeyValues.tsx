@@ -16,7 +16,8 @@ import { css } from '@emotion/css';
 import cx from 'classnames';
 import * as React from 'react';
 
-import { type GrafanaTheme2, type TraceKeyValuePair } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { TraceKeyValuePair } from '@grafana/data/types';
 import { Counter, Icon, useStyles2 } from '@grafana/ui';
 
 import { autoColor } from '../../Theme';

@@ -6,7 +6,7 @@ import { type FC, Fragment, type JSX, type ReactNode, useCallback, useState } fr
 import { useToggle } from 'react-use';
 
 import { AlertLabel, getInheritedProperties } from '@grafana/alerting';
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { Trans, t } from '@grafana/i18n';
 import {
   Button,

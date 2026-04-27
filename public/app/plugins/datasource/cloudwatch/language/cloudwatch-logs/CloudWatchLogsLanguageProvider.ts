@@ -1,7 +1,7 @@
 import Prism, { type Grammar } from 'prismjs';
 import { lastValueFrom } from 'rxjs';
 
-import { type AbsoluteTimeRange, type HistoryItem, LanguageProvider } from '@grafana/data';
+import { type AbsoluteTimeRange, type HistoryItem, LanguageProvider } from '@grafana/data/types';
 import { type BackendDataSourceResponse, type FetchResponse, type TemplateSrv, getTemplateSrv } from '@grafana/runtime';
 import {
   type CompletionItemGroup,

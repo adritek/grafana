@@ -2,7 +2,8 @@ import ansicolor from 'ansicolor';
 import { PureComponent } from 'react';
 import Highlighter from 'react-highlight-words';
 
-import { findHighlightChunksInText, type GrafanaTheme2 } from '@grafana/data';
+import { findHighlightChunksInText } from '@grafana/data/text';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { withTheme2, type Themeable2 } from '@grafana/ui';
 
 interface Style {

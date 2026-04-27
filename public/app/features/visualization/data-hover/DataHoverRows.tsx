@@ -4,8 +4,9 @@ import { type FeatureLike } from 'ol/Feature';
 import { useState } from 'react';
 import * as React from 'react';
 
-import { getFieldDisplayName, type GrafanaTheme2 } from '@grafana/data';
 import { type DataFrame, FieldType } from '@grafana/data/dataframe';
+import { getFieldDisplayName } from '@grafana/data/field';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { Collapse, TabContent, useStyles2 } from '@grafana/ui';
 import { type GeomapLayerHover } from 'app/plugins/panel/geomap/event';
 

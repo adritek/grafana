@@ -1,7 +1,8 @@
 import { css } from '@emotion/css';
 import { useEffect, useMemo } from 'react';
 
-import { type CentralAlertHistorySceneV1Props, type GrafanaTheme2, VariableHide } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import { type CentralAlertHistorySceneV1Props, VariableHide } from '@grafana/data/types';
 import { Trans, t } from '@grafana/i18n';
 import {
   CustomVariable,

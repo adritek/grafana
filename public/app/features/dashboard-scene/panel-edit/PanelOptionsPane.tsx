@@ -2,15 +2,9 @@ import { css } from '@emotion/css';
 import { useMemo } from 'react';
 import { useToggle } from 'react-use';
 
-import {
-  type FieldConfigSource,
-  filterFieldConfigOverrides,
-  type GrafanaTheme2,
-  isStandardFieldProp,
-  type PanelPluginMeta,
-  restoreCustomOverrideRules,
-  type SelectableValue,
-} from '@grafana/data';
+import { filterFieldConfigOverrides, isStandardFieldProp, restoreCustomOverrideRules } from '@grafana/data/panel';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { FieldConfigSource, PanelPluginMeta, SelectableValue } from '@grafana/data/types';
 import { selectors } from '@grafana/e2e-selectors';
 import { t, Trans } from '@grafana/i18n';
 import { config, locationService, reportInteraction } from '@grafana/runtime';

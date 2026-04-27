@@ -1,7 +1,8 @@
 import { css } from '@emotion/css';
 import { memo, forwardRef, useMemo, useState, type JSX } from 'react';
 
-import { type GrafanaTheme2, type Labels } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { Labels } from '@grafana/data/types';
 import { t } from '@grafana/i18n';
 import { Button, Icon, Tooltip, useStyles2 } from '@grafana/ui';
 

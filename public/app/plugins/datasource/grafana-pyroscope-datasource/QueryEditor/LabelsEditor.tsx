@@ -2,7 +2,7 @@ import { css } from '@emotion/css';
 import { useEffect, useRef } from 'react';
 import { useAsync, useLatest } from 'react-use';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { CodeEditor, type Monaco, useStyles2, type monacoTypes } from '@grafana/ui';
 
 import { languageDefinition } from '../pyroscopeql';

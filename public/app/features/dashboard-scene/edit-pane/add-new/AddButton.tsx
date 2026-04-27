@@ -1,6 +1,7 @@
 import { css, cx } from '@emotion/css';
 
-import { type IconName, type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { IconName } from '@grafana/data/types';
 import { useStyles2, Button } from '@grafana/ui';
 
 type AddButtonProps = {

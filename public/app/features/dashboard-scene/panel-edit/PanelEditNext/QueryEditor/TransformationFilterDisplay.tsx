@@ -1,7 +1,8 @@
 import { css } from '@emotion/css';
 import { useCallback, useMemo } from 'react';
 
-import { type DataTransformerConfig, type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { DataTransformerConfig } from '@grafana/data/types';
 import { t } from '@grafana/i18n';
 import { DataTopic } from '@grafana/schema';
 import { Combobox, Field, Stack, useStyles2 } from '@grafana/ui';

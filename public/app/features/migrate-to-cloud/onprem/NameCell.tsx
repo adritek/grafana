@@ -6,7 +6,7 @@ import {
   useGetDashboardByUidQuery,
   useGetLibraryElementByUidQuery,
 } from '@grafana/api-clients/internal/rtkq/legacy/migrate-to-cloud';
-import { type DataSourceInstanceSettings } from '@grafana/data';
+import type { DataSourceInstanceSettings } from '@grafana/data/types';
 import { Trans } from '@grafana/i18n';
 import { config } from '@grafana/runtime';
 import { type CellProps, Stack, Text, Icon, useStyles2 } from '@grafana/ui';

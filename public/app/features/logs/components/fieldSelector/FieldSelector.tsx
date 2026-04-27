@@ -1,7 +1,8 @@
 import { css } from '@emotion/css';
 import { startTransition, useCallback, useMemo, useState } from 'react';
 
-import { fuzzySearch, type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import { fuzzySearch } from '@grafana/data/utils';
 import { useStyles2 } from '@grafana/ui';
 import { defaultOptions } from 'app/plugins/panel/logstable/panelcfg.gen';
 

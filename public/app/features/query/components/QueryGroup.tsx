@@ -8,11 +8,11 @@ import {
   type DataSourceApi,
   type DataSourceInstanceSettings,
   type ScopedVars,
-  getDataSourceRef,
   getDefaultTimeRange,
   LoadingState,
   type PanelData,
-} from '@grafana/data';
+} from '@grafana/data/types';
+import { getDataSourceRef } from '@grafana/data/utils';
 import { selectors } from '@grafana/e2e-selectors';
 import { Trans, t } from '@grafana/i18n';
 import { getDataSourceSrv, locationService } from '@grafana/runtime';

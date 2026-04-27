@@ -1,7 +1,7 @@
 import { css } from '@emotion/css';
 import { useState, useEffect, useMemo } from 'react';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { t } from '@grafana/i18n';
 import { getDataSourceSrv } from '@grafana/runtime';
 import { Modal, useStyles2 } from '@grafana/ui';

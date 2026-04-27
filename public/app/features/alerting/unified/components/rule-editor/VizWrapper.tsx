@@ -1,8 +1,9 @@
 import { css } from '@emotion/css';
 import AutoSizer from 'react-virtualized-auto-sizer';
 
-import { type GrafanaTheme2, type PanelData, type ThresholdsConfig } from '@grafana/data';
 import { isTimeSeriesFrames } from '@grafana/data/dataframe';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { PanelData, ThresholdsConfig } from '@grafana/data/types';
 import { Trans } from '@grafana/i18n';
 import { type GraphThresholdsStyleMode } from '@grafana/schema';
 import { useStyles2 } from '@grafana/ui';

@@ -2,7 +2,9 @@ import { css, cx } from '@emotion/css';
 import { useCallback, useEffect, useState } from 'react';
 import useMeasure from 'react-use/lib/useMeasure';
 
-import { AppEvents, CoreApp, type GrafanaTheme2, PanelPlugin, type PanelProps } from '@grafana/data';
+import { PanelPlugin } from '@grafana/data/panel';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import { AppEvents, CoreApp, type PanelProps } from '@grafana/data/types';
 import { Trans, t } from '@grafana/i18n';
 import { config, locationService } from '@grafana/runtime';
 import { sceneGraph, sceneUtils } from '@grafana/scenes';

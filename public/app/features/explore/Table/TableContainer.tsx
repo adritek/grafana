@@ -2,8 +2,10 @@ import { css } from '@emotion/css';
 import { PureComponent } from 'react';
 import { connect, type ConnectedProps } from 'react-redux';
 
-import { applyFieldOverrides, type SplitOpen, LoadingState, DataLinksContext, type EventBus, EventBusSrv } from '@grafana/data';
 import { type DataFrame, FieldType } from '@grafana/data/dataframe';
+import { type EventBus, EventBusSrv } from '@grafana/data/events';
+import { applyFieldOverrides, DataLinksContext } from '@grafana/data/field';
+import { type SplitOpen, LoadingState } from '@grafana/data/types';
 import { Trans, t } from '@grafana/i18n';
 import { config, getTemplateSrv, PanelRenderer } from '@grafana/runtime';
 import { type TimeZone } from '@grafana/schema';

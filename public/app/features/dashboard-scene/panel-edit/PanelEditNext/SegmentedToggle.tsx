@@ -1,7 +1,8 @@
 import { css, cx } from '@emotion/css';
 import { type KeyboardEvent, useLayoutEffect, useRef, useState } from 'react';
 
-import { type GrafanaTheme2, type IconName } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { IconName } from '@grafana/data/types';
 import { Icon, useStyles2 } from '@grafana/ui';
 
 const ARROW_DIRECTION: Partial<Record<string, 1 | -1>> = {

@@ -3,7 +3,7 @@ import { indexOf } from 'lodash';
 import { Component } from 'react';
 import { type Unsubscribable } from 'rxjs';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { selectors } from '@grafana/e2e-selectors';
 import { Trans, t } from '@grafana/i18n';
 import { getTemplateSrv, RefreshEvent } from '@grafana/runtime';

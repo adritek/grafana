@@ -1,7 +1,8 @@
 import { css } from '@emotion/css';
 import { useState } from 'react';
 
-import { type GrafanaTheme2, type QueryEditorProps } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { QueryEditorProps } from '@grafana/data/types';
 import { Box, InlineField, Input, TagsInput, useStyles2 } from '@grafana/ui';
 
 import { type GraphiteDatasource } from '../datasource';

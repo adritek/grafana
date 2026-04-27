@@ -1,7 +1,8 @@
 import { css } from '@emotion/css';
 import { type ReactNode, useCallback, useState } from 'react';
 
-import { type DataQueryError, type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { DataQueryError } from '@grafana/data/types';
 import { Trans } from '@grafana/i18n';
 import { Alert, type AlertVariant, Button, useTheme2 } from '@grafana/ui';
 

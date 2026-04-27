@@ -3,14 +3,6 @@ import { DragDropContext, Draggable, Droppable, type DropResult } from '@hello-p
 import { useCallback, useId, useMemo } from 'react';
 
 import {
-  DataTransformerID,
-  type GrafanaTheme2,
-  standardTransformers,
-  type TransformerRegistryItem,
-  type TransformerUIProps,
-  TransformerCategory,
-} from '@grafana/data';
-import {
   createOrderFieldsComparer,
   Order,
   type OrderByItem,
@@ -18,6 +10,14 @@ import {
   OrderByType,
   type OrganizeFieldsTransformerOptions,
 } from '@grafana/data/internal';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import {
+  DataTransformerID,
+  standardTransformers,
+  type TransformerRegistryItem,
+  type TransformerUIProps,
+  TransformerCategory,
+} from '@grafana/data/transformations';
 import { Trans, t } from '@grafana/i18n';
 import {
   Input,

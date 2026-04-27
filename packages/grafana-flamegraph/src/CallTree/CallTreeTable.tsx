@@ -9,7 +9,7 @@ import {
   type TableBodyProps,
 } from 'react-table';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { Icon, useStyles2 } from '@grafana/ui';
 
 import { type CallTreeNode } from './utils';

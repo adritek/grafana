@@ -1,6 +1,8 @@
 import { css } from '@emotion/css';
 
-import { type DisplayValue, getValueFormat, type GrafanaTheme2, type ValueFormatter } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { DisplayValue } from '@grafana/data/types';
+import { getValueFormat, type ValueFormatter } from '@grafana/data/valueFormats';
 import { InteractiveTable, Portal, useStyles2, VizTooltipContainer } from '@grafana/ui';
 
 import { type CollapseConfig, type FlameGraphDataContainer, type LevelItem } from './dataTransform';

@@ -1,7 +1,7 @@
 import { css, cx } from '@emotion/css';
 import { type HTMLAttributes, useEffect } from 'react';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { reportExperimentView } from '@grafana/runtime';
 import { useStyles2 } from '@grafana/ui';
 

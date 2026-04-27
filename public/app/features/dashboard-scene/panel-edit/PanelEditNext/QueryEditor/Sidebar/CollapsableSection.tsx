@@ -1,7 +1,7 @@
 import { css } from '@emotion/css';
 import { type ReactNode, useId } from 'react';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { Icon, Text, useStyles2 } from '@grafana/ui';
 import { getFocusStyles } from '@grafana/ui/internal';
 

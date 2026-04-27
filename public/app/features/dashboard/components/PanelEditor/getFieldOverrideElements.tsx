@@ -1,8 +1,17 @@
 import { css } from '@emotion/css';
 import { cloneDeep } from 'lodash';
 
-import { type FieldConfigOptionsRegistry, type SelectableValue, isSystemOverride as isSystemOverrideGuard, type VariableSuggestionsScope, type DynamicConfigValue, type ConfigOverrideRule, fieldMatchers, type FieldConfigSource } from '@grafana/data';
 import { type DataFrame } from '@grafana/data/dataframe';
+import type { FieldConfigOptionsRegistry } from '@grafana/data/field';
+import { fieldMatchers } from '@grafana/data/transformations';
+import {
+  type SelectableValue,
+  isSystemOverride as isSystemOverrideGuard,
+  type VariableSuggestionsScope,
+  type DynamicConfigValue,
+  type ConfigOverrideRule,
+  type FieldConfigSource,
+} from '@grafana/data/types';
 import { t } from '@grafana/i18n';
 import { config } from '@grafana/runtime';
 import { type MatcherScope } from '@grafana/schema';

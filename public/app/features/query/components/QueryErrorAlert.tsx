@@ -7,7 +7,8 @@ import {
   useAssistant,
   useProvidePageContext,
 } from '@grafana/assistant';
-import { type DataQueryError, type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { DataQueryError } from '@grafana/data/types';
 import { Trans, t } from '@grafana/i18n';
 import { type DataQuery } from '@grafana/schema';
 import { Icon, useStyles2 } from '@grafana/ui';

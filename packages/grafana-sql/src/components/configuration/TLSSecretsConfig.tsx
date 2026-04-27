@@ -1,10 +1,5 @@
-import {
-  type DataSourceJsonData,
-  type DataSourcePluginOptionsEditorProps,
-  type KeyValue,
-  onUpdateDatasourceSecureJsonDataOption,
-  updateDatasourcePluginResetOption,
-} from '@grafana/data';
+import type { DataSourceJsonData, DataSourcePluginOptionsEditorProps, KeyValue } from '@grafana/data/types';
+import { onUpdateDatasourceSecureJsonDataOption, updateDatasourcePluginResetOption } from '@grafana/data/utils';
 import { Trans } from '@grafana/i18n';
 import { Field, Icon, Label, SecretTextArea, Tooltip, Stack } from '@grafana/ui';
 

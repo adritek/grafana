@@ -4,7 +4,8 @@ import classNames from 'classnames';
 import { Resizable } from 're-resizable';
 import { type PropsWithChildren, useEffect } from 'react';
 
-import { type GrafanaTheme2, store } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import { store } from '@grafana/data/utils';
 import { Trans } from '@grafana/i18n';
 import { locationSearchToObject, locationService, useScopes } from '@grafana/runtime';
 import { ErrorBoundaryAlert, floatingUtils, getDragStyles, LinkButton, useStyles2 } from '@grafana/ui';

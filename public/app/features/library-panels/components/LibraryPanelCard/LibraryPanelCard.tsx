@@ -2,7 +2,7 @@ import { css } from '@emotion/css';
 import { type ReactElement, useState, type JSX } from 'react';
 import Skeleton from 'react-loading-skeleton';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { Trans } from '@grafana/i18n';
 import { usePanelPluginMeta } from '@grafana/runtime/internal';
 import { Icon, Link, useStyles2 } from '@grafana/ui';

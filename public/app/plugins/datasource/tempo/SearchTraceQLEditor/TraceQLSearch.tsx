@@ -1,7 +1,8 @@
 import { css } from '@emotion/css';
 import { useCallback, useEffect, useState } from 'react';
 
-import { type CoreApp, type GrafanaTheme2, type TimeRange } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { CoreApp, TimeRange } from '@grafana/data/types';
 import { TemporaryAlert } from '@grafana/o11y-ds-frontend';
 import { config, type FetchError, getTemplateSrv, reportInteraction } from '@grafana/runtime';
 import { Alert, Button, Stack, Select, useStyles2, TextLink } from '@grafana/ui';

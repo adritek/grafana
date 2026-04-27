@@ -1,6 +1,6 @@
 import { css } from '@emotion/css';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { t } from '@grafana/i18n';
 import { IconButton, useStyles2, Spinner, Stack, Text } from '@grafana/ui';
 import { ConfirmContent, type ConfirmContentProps } from '@grafana/ui/internal';

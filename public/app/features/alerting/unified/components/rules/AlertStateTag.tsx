@@ -1,6 +1,6 @@
 import { memo } from 'react';
 
-import { type AlertState } from '@grafana/data';
+import type { AlertState } from '@grafana/data/types';
 import { Trans, t } from '@grafana/i18n';
 import { Icon, Tooltip } from '@grafana/ui';
 import {

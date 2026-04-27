@@ -1,7 +1,7 @@
 import { css } from '@emotion/css';
 import { useId, useMemo } from 'react';
 
-import { createFieldConfigRegistry, type SetFieldConfigOptionsArgs } from '@grafana/data';
+import { createFieldConfigRegistry, type SetFieldConfigOptionsArgs } from '@grafana/data/panel';
 import { type GraphFieldConfig, type TableSparklineCellOptions } from '@grafana/schema';
 import { Field, useStyles2 } from '@grafana/ui';
 import { defaultSparklineCellConfig } from '@grafana/ui/internal';

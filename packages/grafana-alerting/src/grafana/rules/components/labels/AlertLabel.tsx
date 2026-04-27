@@ -3,7 +3,8 @@ import { type CSSProperties, type HTMLAttributes, useMemo } from 'react';
 import tinycolor2 from 'tinycolor2';
 import { type MergeExclusive } from 'type-fest';
 
-import { type GrafanaTheme2, type IconName } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { IconName } from '@grafana/data/types';
 import { Icon, Stack, getTagColorsFromName, useStyles2 } from '@grafana/ui';
 
 export type LabelSize = 'md' | 'sm' | 'xs';

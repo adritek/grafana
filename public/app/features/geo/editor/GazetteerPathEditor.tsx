@@ -1,7 +1,9 @@
 import { css } from '@emotion/css';
 import { useMemo, useState, useEffect } from 'react';
 
-import { type StandardEditorProps, type SelectableValue, type GrafanaTheme2 } from '@grafana/data';
+import type { StandardEditorProps } from '@grafana/data/field';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { SelectableValue } from '@grafana/data/types';
 import { Alert, Select, useStyles2 } from '@grafana/ui';
 
 import { GAZETTEER_OPTIONS, type Gazetteer, getGazetteer } from '../gazetteer/gazetteer';

@@ -1,7 +1,8 @@
 import { css, cx } from '@emotion/css';
 import { useToggle } from 'react-use';
 
-import { CoreApp, type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import { CoreApp } from '@grafana/data/types';
 import { Icon, useStyles2, RadioButtonGroup, Field, clearButtonStyles, Button } from '@grafana/ui';
 
 import { type Query } from '../types';

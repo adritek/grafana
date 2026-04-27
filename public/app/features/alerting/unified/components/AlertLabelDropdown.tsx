@@ -1,7 +1,7 @@
 import { css } from '@emotion/css';
 import { type FC, forwardRef } from 'react';
 
-import { type SelectableValue } from '@grafana/data';
+import type { SelectableValue } from '@grafana/data/types';
 import { t } from '@grafana/i18n';
 import { Combobox, type ComboboxOption, Field, useStyles2 } from '@grafana/ui';
 

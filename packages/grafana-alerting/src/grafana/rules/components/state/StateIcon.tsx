@@ -2,7 +2,7 @@ import { css, keyframes } from '@emotion/css';
 import { upperFirst } from 'lodash';
 import { type ComponentProps, memo } from 'react';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { Icon, type IconName, Text, Tooltip, useStyles2, useTheme2 } from '@grafana/ui';
 
 import type { Health, State, Type } from './types';

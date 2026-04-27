@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react';
 
-import { createDataFrame } from '@grafana/data';
+import { createDataFrame } from '@grafana/data/dataframe';
 import { useTheme2 } from '@grafana/ui';
 
 import { data } from './FlameGraph/testData/dataNestedSet';

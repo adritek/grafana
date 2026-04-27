@@ -1,5 +1,13 @@
-import { FieldColorModeId, FieldConfigProperty, identityOverrideProcessor, PanelPlugin, histogramFieldInfo, buildHistogram, VisualizationSuggestionScore, DataFrameType } from '@grafana/data';
 import { FieldType } from '@grafana/data/dataframe';
+import { identityOverrideProcessor } from '@grafana/data/field';
+import { PanelPlugin } from '@grafana/data/panel';
+import { histogramFieldInfo, buildHistogram } from '@grafana/data/transformations';
+import {
+  FieldColorModeId,
+  FieldConfigProperty,
+  VisualizationSuggestionScore,
+  DataFrameType,
+} from '@grafana/data/types';
 import { t } from '@grafana/i18n';
 import { commonOptionsBuilder, getGraphFieldOptions, LegendDisplayMode } from '@grafana/ui';
 import { StackingEditor } from '@grafana/ui/internal';

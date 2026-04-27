@@ -1,6 +1,7 @@
 import { css } from '@emotion/css';
 
-import { type StandardEditorProps, type GrafanaTheme2, type UnitFieldConfigSettings } from '@grafana/data';
+import type { StandardEditorProps, UnitFieldConfigSettings } from '@grafana/data/field';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { t } from '@grafana/i18n';
 import { IconButton, UnitPicker, useStyles2 } from '@grafana/ui';
 

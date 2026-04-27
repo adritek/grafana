@@ -1,13 +1,9 @@
 import { css } from '@emotion/css';
 import { type FormEvent, useCallback } from 'react';
 
-import {
-  type DataSourceInstanceSettings,
-  type GrafanaTheme2,
-  type MetricFindValue,
-  type SelectableValue,
-  readCSV,
-} from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { DataSourceInstanceSettings, MetricFindValue, SelectableValue } from '@grafana/data/types';
+import { readCSV } from '@grafana/data/utils';
 import { selectors } from '@grafana/e2e-selectors';
 import { Trans, t } from '@grafana/i18n';
 import { EditorField } from '@grafana/plugin-ui';

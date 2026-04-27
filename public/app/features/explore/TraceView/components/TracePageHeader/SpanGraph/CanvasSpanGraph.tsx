@@ -15,7 +15,7 @@
 import { css } from '@emotion/css';
 import { memo, useCallback, useEffect, useRef } from 'react';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { useStyles2, useTheme2 } from '@grafana/ui';
 
 import { autoColor } from '../../Theme';

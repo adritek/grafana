@@ -3,14 +3,14 @@ import { type FormEvent, PureComponent } from 'react';
 import { connect, type ConnectedProps } from 'react-redux';
 import { bindActionCreators } from 'redux';
 
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import {
-  type GrafanaTheme2,
   LoadingState,
   type SelectableValue,
   type VariableHide,
   type VariableType,
   type VariableWithOptions,
-} from '@grafana/data';
+} from '@grafana/data/types';
 import { selectors } from '@grafana/e2e-selectors';
 import { Trans, t } from '@grafana/i18n';
 import { locationService } from '@grafana/runtime';

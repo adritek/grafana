@@ -1,7 +1,7 @@
 import { css, cx } from '@emotion/css';
 import { Fragment, useState } from 'react';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { Stack, InlineLabel, useStyles2 } from '@grafana/ui';
 
 import { type FuncInstance } from '../gfunc';

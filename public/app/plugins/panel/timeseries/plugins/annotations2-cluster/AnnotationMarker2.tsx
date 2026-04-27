@@ -5,8 +5,9 @@ import * as React from 'react';
 import { type ReactNode, useState } from 'react';
 import { createPortal } from 'react-dom';
 
-import { type ActionModel, type GrafanaTheme2, type InterpolateFunction, type LinkModel } from '@grafana/data';
 import { type DataFrame } from '@grafana/data/dataframe';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { ActionModel, InterpolateFunction, LinkModel } from '@grafana/data/types';
 import { selectors } from '@grafana/e2e-selectors';
 import { t } from '@grafana/i18n';
 import { type TimeZone } from '@grafana/schema';

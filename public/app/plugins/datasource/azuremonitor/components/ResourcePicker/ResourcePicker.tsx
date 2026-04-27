@@ -4,7 +4,7 @@ import { useCallback, useEffect, useState } from 'react';
 import * as React from 'react';
 import { useEffectOnce } from 'react-use';
 
-import { LocalStorageValueProvider } from '@grafana/data';
+import { LocalStorageValueProvider } from '@grafana/data/utils';
 import { Trans, t } from '@grafana/i18n';
 import { config, reportInteraction } from '@grafana/runtime';
 import {

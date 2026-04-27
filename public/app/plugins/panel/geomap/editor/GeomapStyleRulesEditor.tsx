@@ -1,6 +1,6 @@
 import { useCallback } from 'react';
 
-import { type StandardEditorProps, type StandardEditorsRegistryItem } from '@grafana/data';
+import type { StandardEditorProps, StandardEditorsRegistryItem } from '@grafana/data/field';
 import { t } from '@grafana/i18n';
 import { Button, useTheme2 } from '@grafana/ui';
 

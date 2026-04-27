@@ -1,4 +1,4 @@
-import { textUtil } from '@grafana/data';
+import { textUtil } from '@grafana/data/text';
 import { t } from '@grafana/i18n';
 import { Alert, Icon, Stack } from '@grafana/ui';
 

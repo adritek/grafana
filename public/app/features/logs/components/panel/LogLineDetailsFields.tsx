@@ -3,8 +3,10 @@ import { isEqual } from 'lodash';
 import { parse, stringify } from 'lossless-json';
 import { memo, useCallback, useEffect, useMemo, useState } from 'react';
 
-import { CoreApp, fuzzySearch, type GrafanaTheme2, type IconName, type LinkModel, type LogLabelStatsModel } from '@grafana/data';
 import { type Field } from '@grafana/data/dataframe';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import { CoreApp, type IconName, type LinkModel, type LogLabelStatsModel } from '@grafana/data/types';
+import { fuzzySearch } from '@grafana/data/utils';
 import { t } from '@grafana/i18n';
 import { reportInteraction } from '@grafana/runtime';
 import { ClipboardButton, DataLinkButton, IconButton, type IconSize, useStyles2 } from '@grafana/ui';

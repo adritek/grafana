@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 
-import { type PanelProps, VizOrientation } from '@grafana/data';
+import { type PanelProps, VizOrientation } from '@grafana/data/types';
 import { PanelDataErrorView } from '@grafana/runtime';
 import {
   type AdHocFilterItem,

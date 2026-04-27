@@ -3,7 +3,7 @@ import { type Placement } from '@popperjs/core';
 import classnames from 'classnames';
 import { type ReactElement, type ReactNode, cloneElement, useRef } from 'react';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { Popover as GrafanaPopover, PopoverController, Stack, useStyles2 } from '@grafana/ui';
 
 export interface PopupCardProps {

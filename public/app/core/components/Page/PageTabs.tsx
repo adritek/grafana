@@ -1,6 +1,7 @@
 import { css } from '@emotion/css';
 
-import { type NavModelItem, type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { NavModelItem } from '@grafana/data/types';
 import { useStyles2, TabsBar, Tab, toIconName } from '@grafana/ui';
 
 export interface Props {

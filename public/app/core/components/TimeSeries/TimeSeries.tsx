@@ -1,7 +1,7 @@
 import { useCallback } from 'react';
 
-import { type TimeRange } from '@grafana/data';
 import { type DataFrame } from '@grafana/data/dataframe';
+import type { TimeRange } from '@grafana/data/types';
 import { config } from '@grafana/runtime';
 import { useTheme2 } from '@grafana/ui';
 import { hasVisibleLegendSeries, PlotLegend, type UPlotConfigBuilder } from '@grafana/ui/internal';

@@ -2,7 +2,9 @@ import { css } from '@emotion/css';
 import moment, { type Moment } from 'moment/moment';
 import { type ChangeEvent, useState } from 'react';
 
-import { dateTimeAsMoment, getTimeZoneInfo, type GrafanaTheme2, isDateTime, type SelectableValue } from '@grafana/data';
+import { dateTimeAsMoment, getTimeZoneInfo, isDateTime } from '@grafana/data/datetime';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { SelectableValue } from '@grafana/data/types';
 import { t } from '@grafana/i18n';
 import {
   Button,

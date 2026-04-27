@@ -2,7 +2,7 @@ import { css } from '@emotion/css';
 import React, { type AriaAttributes, type ReactNode } from 'react';
 import Skeleton from 'react-loading-skeleton';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { Stack, Text, useStyles2 } from '@grafana/ui';
 
 interface ListItemProps extends AriaAttributes {

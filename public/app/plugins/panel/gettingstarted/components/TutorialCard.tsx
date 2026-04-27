@@ -1,7 +1,8 @@
 import { css } from '@emotion/css';
 import { type MouseEvent } from 'react';
 
-import { type GrafanaTheme2, store } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import { store } from '@grafana/data/utils';
 import { t } from '@grafana/i18n';
 import { reportInteraction } from '@grafana/runtime';
 import { useStyles2 } from '@grafana/ui';

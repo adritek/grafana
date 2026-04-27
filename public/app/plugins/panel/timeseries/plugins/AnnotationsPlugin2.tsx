@@ -4,8 +4,9 @@ import { createPortal } from 'react-dom';
 import tinycolor from 'tinycolor2';
 import uPlot from 'uplot';
 
-import { colorManipulator, DataTopic, type InterpolateFunction } from '@grafana/data';
 import { arrayToDataFrame, type DataFrame } from '@grafana/data/dataframe';
+import { colorManipulator } from '@grafana/data/themes';
+import { DataTopic, type InterpolateFunction } from '@grafana/data/types';
 import { type TimeZone } from '@grafana/schema';
 import {
   DEFAULT_ANNOTATION_COLOR,

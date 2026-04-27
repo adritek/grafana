@@ -1,4 +1,5 @@
-import { dateTime, type UrlQueryMap } from '@grafana/data';
+import { dateTime } from '@grafana/data/datetime';
+import type { UrlQueryMap } from '@grafana/data/utils';
 import { selectors as e2eSelectors } from '@grafana/e2e-selectors';
 import { Trans, t } from '@grafana/i18n';
 import { config } from '@grafana/runtime';

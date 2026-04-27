@@ -1,4 +1,4 @@
-import { type PanelData } from '@grafana/data';
+import type { PanelData } from '@grafana/data/types';
 import { useTheme2 } from '@grafana/ui';
 
 import { STAT, TIMESERIES } from '../utils/constants';

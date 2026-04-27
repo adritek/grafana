@@ -1,7 +1,7 @@
 import { type Decorator } from '@storybook/react';
 import * as React from 'react';
 
-import { getThemeById, ThemeContext } from '@grafana/data';
+import { getThemeById, ThemeContext } from '@grafana/data/themes';
 import { GlobalStyles } from '@grafana/ui';
 
 interface ThemeableStoryProps {

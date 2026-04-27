@@ -2,8 +2,9 @@ import { css, cx } from '@emotion/css';
 import { forwardRef } from 'react';
 import { useAsync } from 'react-use';
 
-import { type GrafanaTheme2, type ScopedVars } from '@grafana/data';
 import { sanitize, sanitizeUrl } from '@grafana/data/internal';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { ScopedVars } from '@grafana/data/types';
 import { selectors } from '@grafana/e2e-selectors';
 import { t } from '@grafana/i18n';
 import { type DashboardLink } from '@grafana/schema';

@@ -1,7 +1,7 @@
 import { css } from '@emotion/css';
 import { isEmpty } from 'lodash';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { Trans } from '@grafana/i18n';
 import { Stack, useStyles2 } from '@grafana/ui';
 

@@ -1,7 +1,7 @@
 import { css } from '@emotion/css';
 import { useEffectOnce } from 'react-use';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { Trans } from '@grafana/i18n';
 import { Alert, useStyles2 } from '@grafana/ui';
 import { type AppNotification, timeoutMap } from 'app/types/appNotifications';

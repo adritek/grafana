@@ -1,7 +1,8 @@
 import { css, cx } from '@emotion/css';
 import * as React from 'react';
 
-import { type GrafanaTheme2, renderMarkdown } from '@grafana/data';
+import { renderMarkdown } from '@grafana/data/text';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { useStyles2 } from '@grafana/ui';
 
 export interface Props extends React.HTMLAttributes<HTMLDivElement> {

@@ -1,7 +1,7 @@
 import { type PropsOf } from '@emotion/react';
 
 import { useAssistant } from '@grafana/assistant';
-import { AppEvents } from '@grafana/data';
+import { AppEvents } from '@grafana/data/types';
 import { t } from '@grafana/i18n';
 import { config } from '@grafana/runtime';
 import { type Button, type ComponentSize, Dropdown, Menu } from '@grafana/ui';

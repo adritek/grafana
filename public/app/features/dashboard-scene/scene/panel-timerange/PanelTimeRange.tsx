@@ -1,14 +1,9 @@
 import { css } from '@emotion/css';
 import { capitalize } from 'lodash';
 
-import {
-  type DataQueryRequest,
-  dateMath,
-  getDefaultTimeRange,
-  type GrafanaTheme2,
-  rangeUtil,
-  type TimeRange,
-} from '@grafana/data';
+import { dateMath, rangeUtil } from '@grafana/data/datetime';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import { type DataQueryRequest, getDefaultTimeRange, type TimeRange } from '@grafana/data/types';
 import { config } from '@grafana/runtime';
 import {
   type ExtraQueryDescriptor,

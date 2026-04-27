@@ -4,7 +4,7 @@ import { type MouseEvent } from 'react';
 import * as React from 'react';
 
 // Components
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { type IconName, type IconType, type IconSize, IconButton, useStyles2 } from '@grafana/ui';
 
 interface Props {

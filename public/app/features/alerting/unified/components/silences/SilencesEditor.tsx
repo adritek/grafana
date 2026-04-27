@@ -6,13 +6,13 @@ import { useParams } from 'react-router-dom-v5-compat';
 import { useDebounce } from 'react-use';
 
 import {
-  type GrafanaTheme2,
   addDurationToDate,
   dateTime,
   intervalToAbbreviatedDurationString,
   isValidDate,
   parseDuration,
-} from '@grafana/data';
+} from '@grafana/data/datetime';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { Trans, t } from '@grafana/i18n';
 import { isFetchError, locationService } from '@grafana/runtime';
 import {

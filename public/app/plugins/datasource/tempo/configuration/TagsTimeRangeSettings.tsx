@@ -1,4 +1,5 @@
-import { type DataSourcePluginOptionsEditorProps, updateDatasourcePluginJsonDataOption } from '@grafana/data';
+import type { DataSourcePluginOptionsEditorProps } from '@grafana/data/types';
+import { updateDatasourcePluginJsonDataOption } from '@grafana/data/utils';
 import { Combobox, InlineField, InlineFieldRow, useStyles2 } from '@grafana/ui';
 
 import { type TempoJsonData } from '../types';

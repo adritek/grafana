@@ -1,8 +1,9 @@
 import pluralize from 'pluralize';
 import * as React from 'react';
 
-import { type QueryEditorProps, type SelectableValue, rangeUtil, type DataQueryRequest } from '@grafana/data';
 import { type Field } from '@grafana/data/dataframe';
+import { rangeUtil } from '@grafana/data/datetime';
+import type { QueryEditorProps, SelectableValue, DataQueryRequest } from '@grafana/data/types';
 import { config, getDataSourceSrv } from '@grafana/runtime';
 import {
   InlineField,

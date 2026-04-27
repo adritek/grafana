@@ -1,7 +1,7 @@
 import { css } from '@emotion/css';
 import { type ButtonHTMLAttributes } from 'react';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { Button, type ButtonVariant, type IconName, LinkButton, useStyles2 } from '@grafana/ui';
 
 import { EmptyArea } from './EmptyArea';

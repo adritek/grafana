@@ -3,7 +3,7 @@ import yaml from 'js-yaml';
 import type * as MonacoEditorModule from 'monaco-editor';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { t } from '@grafana/i18n';
 import {
   CodeEditor,

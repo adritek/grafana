@@ -1,8 +1,16 @@
 import { css } from '@emotion/css';
 import { useCallback, useMemo, useState } from 'react';
 
-import { CoreApp, type FieldConfigSource, type GrafanaTheme2, LoadingState, LogsSortOrder, type PanelData, type PanelProps } from '@grafana/data';
 import { type DataFrame } from '@grafana/data/dataframe';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import {
+  CoreApp,
+  type FieldConfigSource,
+  LoadingState,
+  LogsSortOrder,
+  type PanelData,
+  type PanelProps,
+} from '@grafana/data/types';
 import { usePanelContext, useStyles2 } from '@grafana/ui';
 import { SETTING_KEY_ROOT } from 'app/features/explore/Logs/utils/logs';
 import { getDefaultFieldSelectorWidth } from 'app/features/logs/components/fieldSelector/FieldSelector';
@@ -319,6 +327,7 @@ export const LogsTable = ({
           />
 
           <LogsTableDetails
+            containerElement={containerElement}
             options={tableOptions}
             onOptionsChange={handleTableOptionsChange}
             timeRange={data.timeRange}

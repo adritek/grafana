@@ -1,6 +1,6 @@
 import { css, keyframes } from '@emotion/css';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { Trans } from '@grafana/i18n';
 import { locationService } from '@grafana/runtime';
 import { Button, Spinner, Stack, useStyles2 } from '@grafana/ui';

@@ -2,7 +2,7 @@ import { css } from '@emotion/css';
 import { PureComponent } from 'react';
 
 import { QueryWithAssistantButton } from '@grafana/assistant';
-import { CoreApp, type QueryEditorProps, type SelectableValue } from '@grafana/data';
+import { CoreApp, type QueryEditorProps, type SelectableValue } from '@grafana/data/types';
 import { config, reportInteraction } from '@grafana/runtime';
 import {
   Button,

@@ -17,7 +17,8 @@ import cx from 'classnames';
 import DOMPurify from 'dompurify';
 import { type PropsWithChildren } from 'react';
 
-import { type GrafanaTheme2, type PluginExtensionLink, type TraceKeyValuePair } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import type { PluginExtensionLink, TraceKeyValuePair } from '@grafana/data/types';
 import { Icon, useStyles2 } from '@grafana/ui';
 
 import { autoColor } from '../../Theme';

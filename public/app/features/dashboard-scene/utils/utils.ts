@@ -1,4 +1,5 @@
-import { getDataSourceRef, type IntervalVariableModel, type ScopedVars } from '@grafana/data';
+import type { IntervalVariableModel, ScopedVars } from '@grafana/data/types';
+import { getDataSourceRef } from '@grafana/data/utils';
 import { t } from '@grafana/i18n';
 import { config, getDataSourceSrv } from '@grafana/runtime';
 import {

@@ -4,7 +4,7 @@ import { useCallback, useEffect, useId, useState } from 'react';
 import * as React from 'react';
 import { useUpdateEffect } from 'react-use';
 
-import { type GrafanaTheme2 } from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { reportInteraction } from '@grafana/runtime';
 import { ReactUtils, useStyles2 } from '@grafana/ui';
 

@@ -1,7 +1,7 @@
 import { cx } from '@emotion/css';
 import { useState } from 'react';
 
-import { type DataSourcePluginOptionsEditorProps } from '@grafana/data';
+import type { DataSourcePluginOptionsEditorProps } from '@grafana/data/types';
 import {
   Box,
   InlineField,

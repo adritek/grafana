@@ -1,12 +1,8 @@
 import { css } from '@emotion/css';
 import { useCallback, useMemo, useState } from 'react';
 
-import {
-  FeatureState,
-  type FieldConfigSource,
-  type GrafanaTheme2,
-  type PanelPluginVisualizationSuggestion,
-} from '@grafana/data';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import { FeatureState, type FieldConfigSource, type PanelPluginVisualizationSuggestion } from '@grafana/data/types';
 import { t, Trans } from '@grafana/i18n';
 import { sceneGraph, type VizPanel } from '@grafana/scenes';
 import { FeatureBadge, Icon, Stack, Tooltip, useStyles2 } from '@grafana/ui';

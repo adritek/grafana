@@ -2,7 +2,7 @@ import * as H from 'history';
 import React, { useContext } from 'react';
 import { BehaviorSubject, type Observable } from 'rxjs';
 
-import { deprecationWarning, type UrlQueryMap, urlUtil } from '@grafana/data';
+import { deprecationWarning, type UrlQueryMap, urlUtil } from '@grafana/data/utils';
 import { attachDebugger, createLogger } from '@grafana/ui';
 
 import { config } from '../config';

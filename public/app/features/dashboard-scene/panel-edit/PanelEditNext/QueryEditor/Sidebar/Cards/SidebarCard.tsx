@@ -1,7 +1,7 @@
 import { css, cx } from '@emotion/css';
 import { useCallback, useState } from 'react';
 
-import { colorManipulator, type GrafanaTheme2 } from '@grafana/data';
+import { colorManipulator, type GrafanaTheme2 } from '@grafana/data/themes';
 import { t } from '@grafana/i18n';
 import { Icon, useStyles2, useTheme2 } from '@grafana/ui';
 

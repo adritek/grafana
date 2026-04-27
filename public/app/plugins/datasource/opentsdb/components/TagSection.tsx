@@ -2,7 +2,8 @@ import debounce from 'debounce-promise';
 import { has, size } from 'lodash';
 import { useState } from 'react';
 
-import { type SelectableValue, toOption } from '@grafana/data';
+import type { SelectableValue } from '@grafana/data/types';
+import { toOption } from '@grafana/data/utils';
 import {
   Select,
   InlineFormLabel,

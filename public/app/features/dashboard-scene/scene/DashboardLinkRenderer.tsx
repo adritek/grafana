@@ -1,8 +1,8 @@
 import { css, cx } from '@emotion/css';
 import { useCallback, useMemo } from 'react';
 
-import { type GrafanaTheme2 } from '@grafana/data';
 import { sanitizeUrl } from '@grafana/data/internal';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
 import { selectors } from '@grafana/e2e-selectors';
 import { type DashboardLink } from '@grafana/schema';
 import { MenuItem, Tooltip, useElementSelection, useStyles2 } from '@grafana/ui';

@@ -3,7 +3,9 @@ import { noop } from 'lodash';
 import { useCallback, useMemo } from 'react';
 import { useAsync } from 'react-use';
 
-import { CoreApp, DataSourcePluginContextProvider, type GrafanaTheme2, LoadingState } from '@grafana/data';
+import { DataSourcePluginContextProvider } from '@grafana/data/context';
+import type { GrafanaTheme2 } from '@grafana/data/themes';
+import { CoreApp, LoadingState } from '@grafana/data/types';
 import { Trans, t } from '@grafana/i18n';
 import { type PromQuery } from '@grafana/prometheus';
 import { getDataSourceSrv } from '@grafana/runtime';
